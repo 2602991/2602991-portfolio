@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tables.html">Timetable</a></li>
+            <li><a href="register.html" class="active">Register</a></li>
+            <li><a href="media.html">Media</a></li>
+        </ul>
+    </nav>
+
+    <h1>Student Registration Form</h1>
+
+    <!-- Task 3: action = form_result.html, method = get (so the data is visible in the address bar) -->
+    <form action="form_result.html" method="get">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <p><label class="field" for="fullname">Full name:</label>
+               <input type="text" id="fullname" name="fullname" required placeholder="Your full name" maxlength="40"></p>
+
+            <p><label class="field" for="pwd">Password:</label>
+               <input type="password" id="pwd" name="password" required minlength="6" placeholder="min 6 characters"></p>
+
+            <p><label class="field" for="email">Email:</label>
+               <input type="email" id="email" name="email" required placeholder="you@example.com"></p>
+
+            <p><label class="field" for="phone">Phone:</label>
+               <input type="tel" id="phone" name="phone" placeholder="0300-1234567" pattern="[0-9]{4}-[0-9]{7}" title="Format: 0300-1234567"></p>
+
+            <p><label class="field" for="dob">Date of birth:</label>
+               <input type="date" id="dob" name="dob" required></p>
+
+            <p><label class="field" for="website">Website:</label>
+               <input type="url" id="website" name="website" placeholder="https://example.com"></p>
+
+            <p><label class="field" for="photo">Photo:</label>
+               <input type="file" id="photo" name="photo" accept="image/*"></p>
+
+            <p><label class="field" for="color">Favourite colour:</label>
+               <input type="color" id="color" name="color" value="#e6e6fa"></p>
+
+            <p><label class="field" for="mood">Confidence (0-100):</label>
+               <input type="range" id="mood" name="confidence" min="0" max="100" value="70"></p>
+
+            <p>Residence:
+               <input type="radio" id="hostel" name="residence" value="hostel" checked>
+               <label for="hostel">Hostel</label>
+               <input type="radio" id="day" name="residence" value="day-scholar">
+               <label for="day">Day scholar</label></p>
+
+            <p>Hobbies:
+               <input type="checkbox" id="h1" name="hobby" value="reading" checked>
+               <label for="h1">Reading</label>
+               <input type="checkbox" id="h2" name="hobby" value="crochet">
+               <label for="h2">Crochet</label>
+               <input type="checkbox" id="h3" name="hobby" value="sports">
+               <label for="h3">Sports</label></p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            <p><label class="field" for="regno">Registration no:</label>
+               <input type="text" id="regno" name="regno" value="2602991" pattern="[0-9]{7}" title="Exactly 7 digits" required></p>
+
+            <p><label class="field" for="semester">Semester:</label>
+               <input type="number" id="semester" name="semester" min="1" max="8" value="1"></p>
+
+            <p><label class="field" for="dept">Department:</label>
+               <input type="text" id="dept" name="department" value="Computer Science" readonly></p>
+
+            <p><label class="field" for="section">Section:</label>
+               <select id="section" name="section">
+                   <option value="A">A</option>
+                   <option value="B" selected>B</option>
+                   <option value="C">C</option>
+               </select></p>
+
+            <p><label class="field" for="prog">Program:</label>
+               <input list="programs" id="prog" name="program" placeholder="Type or choose">
+               <datalist id="programs">
+                   <option value="BS Computer Science">
+                   <option value="BS Software Engineering">
+                   <option value="BS Cyber Security">
+                   <option value="BS Artificial Intelligence">
+               </datalist></p>
+
+            <p><label for="about">Why did you choose this degree?</label><br>
+               <textarea id="about" name="about" rows="4" cols="40">It has better scope.</textarea></p>
+        </fieldset>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+        <!-- extra button: overrides the form target for this click only -->
+        <input type="submit" value="Submit in new tab" formtarget="_blank">
+    </form>
+</body>
+</html>

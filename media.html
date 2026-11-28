@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graphics and Media</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tables.html">Timetable</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="media.html" class="active">Media</a></li>
+        </ul>
+    </nav>
+
+    <h1>Graphics and Media</h1>
+
+    <h2>Canvas: a house</h2>
+    <canvas id="houseCanvas" width="400" height="250">
+        Your browser does not support the canvas element.
+    </canvas>
+
+    <script>
+        const c = document.getElementById("houseCanvas");
+        const ctx = c.getContext("2d");
+
+        // sun (circle)
+        ctx.beginPath();
+        ctx.arc(340, 50, 30, 0, 2 * Math.PI);
+        ctx.fillStyle = "gold";
+        ctx.fill();
+
+        // house body (rectangle)
+        ctx.fillStyle = "#d8c8f0";
+        ctx.fillRect(100, 120, 180, 100);
+
+        // roof (triangle)
+        ctx.beginPath();
+        ctx.moveTo(90, 120);
+        ctx.lineTo(190, 50);
+        ctx.lineTo(290, 120);
+        ctx.closePath();
+        ctx.fillStyle = "#ff69b4";
+        ctx.fill();
+
+        // door
+        ctx.fillStyle = "#7e5bb5";
+        ctx.fillRect(170, 160, 40, 60);
+
+        // ground (line)
+        ctx.beginPath();
+        ctx.moveTo(0, 220);
+        ctx.lineTo(400, 220);
+        ctx.strokeStyle = "green";
+        ctx.lineWidth = 4;
+        ctx.stroke();
+
+        // text
+        ctx.font = "20px Arial";
+        ctx.fillStyle = "black";
+        ctx.fillText("My House", 150, 245);
+    </script>
+
+    <h2>SVG: a flower</h2>
+    <svg width="400" height="250">
+        <rect x="0" y="200" width="400" height="50" fill="#9be39b" />
+        <line x1="150" y1="200" x2="150" y2="110" stroke="green" stroke-width="5" />
+        <circle cx="150" cy="90" r="20" fill="gold" />
+        <ellipse cx="150" cy="55" rx="14" ry="22" fill="#ff69b4" />
+        <ellipse cx="150" cy="125" rx="14" ry="22" fill="#ff69b4" />
+        <polygon points="260,200 300,120 340,200" fill="#9370db" />
+        <text x="230" y="235" font-size="18" fill="#4b3a6b">I love SVG</text>
+    </svg>
+
+    <h2>Video</h2>
+    <!-- Put YOUR own video file in this folder and keep the same name (or change it here) -->
+    <video width="400" height="225" controls poster="poster.png">
+        <source src="my-video.mp4" type="video/mp4">
+        <source src="my-video.webm" type="video/webm">
+        Your browser does not support the video tag.
+    </video>
+
+    <h2>Audio</h2>
+    <!-- Put YOUR own audio file in this folder and keep the same name (or change it here) -->
+    <audio controls>
+        <source src="my-audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <h2>A page inside a page (iframe)</h2>
+    <iframe src="index.html" width="500" height="250" title="My home page"></iframe>
+</body>
+</html>

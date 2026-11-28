@@ -1,5 +1,82 @@
+/* style.css - shared style sheet for the whole website (Lab 10, Task 5) */
+* { box-sizing: border-box; }
+
+/* ---------- body, headings ---------- */
 body {
-    background-color: lightblue;
-color: darkblue;
-font-family: Arial;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e6e6fa;
+    color: #333;
+    margin: 20px;
 }
+h1, h2 { color: #6a4c93; }
+#main-title { text-align: center; }
+.thanks { text-align: center; color: #6a4c93; }
+.highlight { color: #9b30d0; font-weight: bold; }
+
+/* ---------- links ---------- */
+a:link { color: #6a4c93; }
+a:visited { color: #7e5bb5; }
+a:hover { color: #ff69b4; }
+a:active { color: #d63384; }
+
+/* ---------- navigation menu (ul) ---------- */
+nav ul {
+    list-style-type: none;
+    margin: 0 0 20px 0;
+    padding: 0;
+    background-color: #6a4c93;
+    overflow: hidden;
+}
+nav li { float: left; }
+nav a {
+    display: block;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+nav a:link, nav a:visited { color: white; }
+nav a:hover { background-color: #9370db; color: white; }
+nav a.active { background-color: #ff69b4; color: white; }
+
+/* ---------- boxes ---------- */
+.box { background-color: #f3eefc; border: 2px solid #9370db; padding: 10px; margin: 10px 0; }
+figure img { border-radius: 50%; }
+
+/* ---------- table ---------- */
+table { border-collapse: collapse; background-color: white; }
+table, th, td { border: 1px solid #4b3a6b; }
+th, td { padding: 8px; text-align: center; }
+thead { background-color: #7e5bb5; color: white; }
+tbody tr:nth-child(even) { background-color: #f3eefc; }
+tbody tr:hover { background-color: #d8c8f0; }
+tfoot { background-color: #d8c8f0; }
+caption { font-weight: bold; padding: 8px; color: #6a4c93; }
+
+/* ---------- form ---------- */
+fieldset { background-color: #f3eefc; border: 2px solid #9370db; margin-bottom: 15px; }
+legend { color: #6a4c93; font-weight: bold; }
+label.field { display: inline-block; width: 150px; }
+form p { margin: 8px 0; }
+input[type="text"], input[type="password"], input[type="email"], input[type="tel"],
+input[type="url"], input[type="date"], input[type="number"], select, textarea {
+    padding: 6px;
+    border: 1px solid #9370db;
+    border-radius: 4px;
+}
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    background-color: #fffbe6;
+    border-color: #ff69b4;
+    box-shadow: 0 0 6px #ff69b4;
+}
+input[type="submit"], input[type="reset"] {
+    background-color: #7e5bb5;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+input[type="submit"]:hover, input[type="reset"]:hover { background-color: #6a4c93; }
+
+/* ---------- media page ---------- */
+canvas, svg { background-color: white; border: 1px solid black; }

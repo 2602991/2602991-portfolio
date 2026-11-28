@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sara Zainab - Timetable and Lists</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tables.html" class="active">Timetable</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="media.html">Media</a></li>
+        </ul>
+    </nav>
+
+    <h1 id="main-title">My Timetable and Lists</h1>
+
+    <!-- NOTE: replace the subjects/times below with your REAL timetable -->
+    <table>
+        <caption>Weekly Timetable - Sara Zainab</caption>
+        <thead>
+            <tr>
+                <th>Day</th>
+                <th>8:00 - 9:30</th>
+                <th>9:30 - 11:00</th>
+                <th>11:00 - 12:30</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Monday</td>
+                <td colspan="2">AICT Lab (3 hours)</td>
+                <td>English</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>Programming Fundamentals</td>
+                <td rowspan="2">Pakistan Studies</td>
+                <td>Free</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>English</td>
+                <td>Programming Fundamentals</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4">Timings may change during exams.</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <div class="box">
+        <h3>Steps to make a web page</h3>
+        <ol>
+            <li>Open VS Code and the project folder</li>
+            <li>Create a file ending in .html</li>
+            <li>Write the code and save it</li>
+            <li>Open it in the browser and refresh</li>
+        </ol>
+    </div>
+
+    <div class="box">
+        <h3>My courses</h3>
+        <ul>
+            <li>English</li>
+            <li>Programming Fundamentals
+                <ul>
+                    <li>Variables and data types</li>
+                    <li>Loops</li>
+                </ul>
+            </li>
+            <li>AICT</li>
+            <li>Pakistan Studies</li>
+        </ul>
+    </div>
+
+    <h3>HTML terms</h3>
+    <dl>
+        <dt>Tag</dt>
+        <dd>A keyword inside angle brackets, like &lt;p&gt;.</dd>
+        <dt>Element</dt>
+        <dd>The opening tag, the content and the closing tag together.</dd>
+        <dt>Attribute</dt>
+        <dd>Extra information written inside the opening tag.</dd>
+    </dl>
+
+    <p>HTML is the <span class="highlight">structure</span> of a web page.</p>
+
+    <p><a href="index.html">Back to Home</a></p>
+</body>
+</html>
